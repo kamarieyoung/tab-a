@@ -1,0 +1,35 @@
+# 排除不需要发布的文件
+node_modules/
+.next/
+app/
+public/
+*.log
+.DS_Store
+.env*
+.vscode/
+.idea/
+*.tsbuildinfo
+
+# 保留源文件（如果需要）
+# components/
+# src/
+
+# 构建输出（注意：dist/ 需要在 package.json 的 files 字段中明确包含）
+
+# 配置文件
+tsup.config.ts
+next.config.ts
+postcss.config.mjs
+eslint.config.mjs
+tsconfig.json
+
+# Git 相关
+.git/
+.gitignore
+
+# 测试文件
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+
